@@ -1,0 +1,12 @@
+# Ignorar archivos de configuración del sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar carpetas de configuración de VS Code
+.vscode/
+
+# Si usas composer
+vendor/
+
+# (Opcional) Si no quieres subir tus imágenes de prueba
+# public/assets/img/*
